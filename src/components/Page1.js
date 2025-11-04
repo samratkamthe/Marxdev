@@ -3,11 +3,11 @@ import React from 'react'
 export const Page1 = () => {
   return (
     <div id='page1'>
-        <h1>Lorem ipsum dolor 
+        <h1>DESIGN YOUR WORKFLOW
         </h1>
-        <h2>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tenetur, nihil!
+        <h2>Turn complex architecture into effortless automation.
         </h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Itaque repellendus architecto, quisquam rerum voluptates a libero doloremque quas accusamus nostrum!</p>
+        <p>Map, design, and optimize your web app structure with AI-powered insights. Instantly turn complex ideas into clear, interactive visual models that accelerate development and collaboration.</p>
     </div>
   )
 }

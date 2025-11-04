@@ -91,7 +91,7 @@
    position: relative;
 }
 #page1 h1::before{
-  content:"Lorem ipsum dolor";
+  content:"DESIGN YOUR WORKFLOW ";
   position: absolute;
   color: black;
   top: -4px;
@@ -224,6 +224,7 @@ line-height: 24px;
 
   
 }
+
 
 .Mycard img {
   width: 100%;

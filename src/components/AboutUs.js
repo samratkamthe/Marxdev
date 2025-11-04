@@ -56,7 +56,9 @@ export default function AboutUs() {
             />
             <div className="overlay">
               <h4>Samrat</h4>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              <p > <a href="https://www.linkedin.com/in/samrat-kamthe-a62545246/" style={{ textDecoration: "none", color: "white" }} target="_blank" rel="noopener noreferrer">
+    Connect Samrat on LinkedIn
+  </a></p>
             </div>
           </div>
         </div>
@@ -69,8 +71,10 @@ export default function AboutUs() {
               alt="Card 2"
             />
             <div className="overlay">
-              <h4>Prabhasara</h4>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              <h4>Pabasara</h4>
+               <p> <a href="https://www.linkedin.com/in/pabasara-palihena-91a618211/" style={{ textDecoration: "none", color: "white" }} target="_blank" rel="noopener noreferrer">
+    Connect Pabasara on LinkedIn
+  </a></p>
             </div>
           </div>
         </div>
@@ -84,7 +88,9 @@ export default function AboutUs() {
             />
             <div className="overlay">
               <h4>Saudamini</h4>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+               <p> <a href="https://www.linkedin.com/in/saudamini-tergaonkar/" style={{ textDecoration: "none", color: "white" }} target="_blank" rel="noopener noreferrer">
+    Connect Saudamini on LinkedIn
+  </a></p>
             </div>
           </div>
         </div>
@@ -98,7 +104,9 @@ export default function AboutUs() {
             />
             <div className="overlay">
               <h4>Sandeep</h4>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              <p> <a href="https://www.linkedin.com/in/sandeep-shankar-dhange/" style={{ textDecoration: "none", color: "white" }} target="_blank" rel="noopener noreferrer">
+    Connect Sandeep on LinkedIn
+  </a></p>
             </div>
           </div>
         </div>
@@ -112,8 +120,10 @@ export default function AboutUs() {
               alt="Card 5"
             />
             <div className="overlay">
-              <h4>Amani</h4>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              <h4>Amami</h4>
+               <p> <a href="https://www.linkedin.com/in/amami-uduwana-3b3b46172/" style={{ textDecoration: "none", color: "white" }} target="_blank" rel="noopener noreferrer">
+    Connect Amami on LinkedIn
+  </a></p>
             </div>
           </div>
         </div>

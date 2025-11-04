@@ -51,7 +51,7 @@ export default function Mission() {
   return (
     <div ref={MissionRef} id='Mission'>
    
-    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quidem debitis dolores accusamus cumque vel neque excepturi accusantium. Vitae aliquam vero corporis ut eaque accusamus quo!</p>
+    <p>Empower every organization to design and analyze system architectures effortlessly.</p>
      <img id='colon1' src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/quote-left.svg" alt="" />
      <img id = 'colon2'src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/quote-right.svg" alt="" />
 

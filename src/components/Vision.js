@@ -14,7 +14,9 @@ export default function Product() {
         <img src={manualFlow} alt="" />
         <div id="our-vision">
           <h3>Our Vision</h3>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium maiores sed dolor necessitatibus. Fugiat consequatur vel assumenda unde omnis velit dicta modi fuga.</p>
+          <p>To redefine digital experiences by engineering innovative, future ready web solutions that empower people and businesses worldwide
+
+</p>
         </div>
         <img src={AIIntegration} alt="" />
       </div>

@@ -3,7 +3,7 @@ import React from 'react'
 export default function SignUp() {
   return (
     <div id='green-div'>
-        <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero tempore officiis fugiat unde minima perspiciatis nam, sint omnis quaerat dolorum.</h4>
+        <h4>We believe in a culture of curiosity, open communication, and relentless improvement everyone's ideas matter, and each challenge is an opportunity to grow.</h4>
     </div>
   )
 }
