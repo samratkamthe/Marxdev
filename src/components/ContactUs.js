@@ -6,7 +6,7 @@ export default function contact() {
     <>
    
        <div id="contact" className="container my-5 text-center">
-      <h2 className="mb-4">Contact Us</h2>
+      <h2 className="mb-4">Impressum</h2>
 
       <div className="contact-info">
         <h4>Address</h4>
@@ -28,7 +28,7 @@ export default function contact() {
   
      <footer id='footer'>
       <img src={FooterImg} alt="" />
-    <p>Contact us: <a href="mailto:support@Marxdev.com">support@Marxdev.com</a></p>
+    <p>Contact us: <a href="mailto:Marxdev0911@.com">Marxdev0911@.com</a></p>
     <p>© Copyright 2025, All Rights Reserved By <strong>Marx.dev</strong></p>
   </footer>
   </>
