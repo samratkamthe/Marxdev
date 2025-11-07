@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/Marxdev/static/css/main.08ffc978.css",
+    "main.js": "/Marxdev/static/js/main.6a9e8e69.js",
+    "static/media/BackgroundFilm.mp4": "/Marxdev/static/media/BackgroundFilm.c874c66bcd4b5145e38b.mp4",
+    "static/media/ManualFlow.jpg": "/Marxdev/static/media/ManualFlow.db980f1081d64f305982.jpg",
+    "static/media/PMimg.jpg": "/Marxdev/static/media/PMimg.1e96671578c69d3590a8.jpg",
+    "static/media/Saudamini.img.jpg": "/Marxdev/static/media/Saudamini.img.92c94b4cf0695c637be3.jpg",
+    "static/media/AIIntegration.jpg": "/Marxdev/static/media/AIIntegration.e5d07c1bb4d506ed24e3.jpg",
+    "static/media/sandeepimg.jpg": "/Marxdev/static/media/sandeepimg.79945754eff8704e1ec8.jpg",
+    "static/media/marxdevlogo.png": "/Marxdev/static/media/marxdevlogo.8aa22da7ef9674c393f0.png",
+    "static/media/samratImg.jpg": "/Marxdev/static/media/samratImg.b32fdb397892105858ba.jpg",
+    "static/media/Amimg.jpg": "/Marxdev/static/media/Amimg.0516621d8a20087e186f.jpg",
+    "index.html": "/Marxdev/index.html",
+    "main.08ffc978.css.map": "/Marxdev/static/css/main.08ffc978.css.map",
+    "main.6a9e8e69.js.map": "/Marxdev/static/js/main.6a9e8e69.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.08ffc978.css",
+    "static/js/main.6a9e8e69.js"
+  ]
+}
